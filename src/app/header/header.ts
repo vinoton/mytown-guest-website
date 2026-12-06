@@ -1,10 +1,33 @@
-import { Component } from '@angular/core';
+import { Component, OnDestroy, OnInit, signal } from '@angular/core';
+import { NavigationEnd, Router } from '@angular/router';
+import { Subscription, filter } from 'rxjs';
 
 @Component({
-  imports: [],
   standalone: true,
   selector: 'app-header',
   styleUrl: './header.css',
   templateUrl: './header.html',
 })
-export class Header {}
+export class Header implements OnInit, OnDestroy {
+  isPlanYourTrip = signal(false);
+  private routerSubscription?: Subscription;
+
+  constructor(private router: Router) {}
+
+  ngOnInit() {
+    this.updatePlanYourTripState(this.router.url);
+
+    this.routerSubscription = this.router.events
+      .pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd))
+      .subscribe((event) => this.updatePlanYourTripState(event.urlAfterRedirects));
+  }
+
+  ngOnDestroy() {
+    this.routerSubscription?.unsubscribe();
+  }
+
+  private updatePlanYourTripState(url: string) {
+    const pathname = url.split('?')[0].split('#')[0];
+    this.isPlanYourTrip.set(pathname === '/plan-your-trip');
+  }
+}

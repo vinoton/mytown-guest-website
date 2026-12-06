@@ -1,0 +1,160 @@
+<main id="main">
+  <section class="enquiry-hero">
+    <div class="container">
+      <p class="eyebrow eyebrow--light">LET'S PLAN YOUR NEXT JOURNEY</p>
+      <h1>Start your <em>travel story.</em></h1>
+      <p>Share a few details and our team will help you plan a trip that fits your interests.</p>
+      <div class="enquiry-hero__quick">
+        <span>✓ Personalised packages</span><span>✓ Friendly support</span
+        ><span>✓ Easy planning</span>
+      </div>
+    </div>
+  </section>
+  <section class="enquiry-section">
+    <div class="container enquiry-layout">
+      <div class="enquiry-info">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Your trip begins <span>with a hello.</span></h2>
+        <p>
+          Whether you are planning a family holiday, honeymoon, temple visit, weekend outing or a
+          corporate trip, tell us what you have in mind.
+        </p>
+        <div class="enquiry-info__item">
+          <b>☎</b>
+          <div><strong>Call our team</strong><a href="tel:+919677586207">96775 86207</a></div>
+        </div>
+        <div class="enquiry-info__item">
+          <b>✉</b>
+          <div>
+            <strong>Email us</strong><a href="mailto:info@mytownguest.com">info@mytownguest.com</a>
+          </div>
+        </div>
+        <div class="enquiry-info__item">
+          <b>⌖</b>
+          <div>
+            <strong>Visit us</strong
+            ><span>Old No. 34 / New No. 53, Koonankulam New Street, Srivilliputhur – 626125</span>
+          </div>
+        </div>
+        <div class="enquiry-note">
+          <strong>Prefer WhatsApp?</strong>
+          <p>Submit the form and continue the enquiry directly in WhatsApp.</p>
+        </div>
+      </div>
+      <div class="enquiry-form-card">
+        <div class="form-heading">
+          <div>
+            <p class="eyebrow">TRAVEL ENQUIRY</p>
+            <h2>Tell us your plan</h2>
+          </div>
+          <span class="form-step">01 <small>/ DETAILS</small></span>
+        </div>
+        <form id="enquiry-form" novalidate>
+          <div class="form-grid">
+            <label class="form-field"
+              ><span>Full name <i>*</i></span
+              ><input
+                type="text"
+                name="name"
+                placeholder="Enter your name"
+                autocomplete="name"
+                required
+                minlength="2"
+            /></label>
+            <label class="form-field"
+              ><span>Mobile number <i>*</i></span
+              ><input
+                type="tel"
+                name="phone"
+                placeholder="10-digit mobile number"
+                autocomplete="tel"
+                inputmode="numeric"
+                pattern="[6-9][0-9]{9}"
+                required
+            /></label>
+            <label class="form-field"
+              ><span>Email address</span
+              ><input type="email" name="email" placeholder="you@example.com" autocomplete="email"
+            /></label>
+            <label class="form-field"
+              ><span>Interested in <i>*</i></span
+              ><select name="interest" id="interest" required>
+                <option value="">Choose your travel type</option>
+                <option>Family</option>
+                <option>Honeymoon</option>
+                <option>Adventure</option>
+                <option>Temple Tour</option>
+                <option>Day Trip / Picnic</option>
+                <option>Corporate</option>
+                <option>School Excursion</option>
+                <option>Membership</option>
+                <option>Other</option>
+              </select></label
+            >
+            <label class="form-field"
+              ><span>Preferred destination</span
+              ><select name="destination" id="destination">
+                <option value="">Select destination</option>
+                <option>Chennai</option>
+                <option>Coimbatore</option>
+                <option>Ooty</option>
+                <option>Kodaikanal</option>
+                <option>Yercaud</option>
+                <option>Valparai</option>
+                <option>Masinagudi</option>
+                <option>Topslip</option>
+                <option>Goa</option>
+                <option>Pondicherry</option>
+                <option>Kerala</option>
+                <option>Other / Not decided</option>
+              </select></label
+            >
+            <label class="form-field"
+              ><span>Travel date</span><input type="date" name="travelDate" id="travel-date"
+            /></label>
+            <label class="form-field"
+              ><span>Number of travellers</span
+              ><select name="travellers">
+                <option value="1">1 person</option>
+                <option value="2" selected>2 people</option>
+                <option value="3-5">3–5 people</option>
+                <option value="6-10">6–10 people</option>
+                <option value="11-20">11–20 people</option>
+                <option value="20+">More than 20</option>
+              </select></label
+            >
+            <label class="form-field"
+              ><span>Approximate budget</span
+              ><select name="budget">
+                <option value="Not decided">Not decided</option>
+                <option>Below ₹5,000</option>
+                <option>₹5,000 – ₹10,000</option>
+                <option>₹10,000 – ₹25,000</option>
+                <option>₹25,000 – ₹50,000</option>
+                <option>Above ₹50,000</option>
+              </select></label
+            >
+            <label class="form-field form-field--full"
+              ><span>Additional requirements</span
+              ><textarea
+                name="message"
+                rows="4"
+                placeholder="Tell us about your plans, preferred places or any special requirements..."
+              ></textarea>
+            </label>
+          </div>
+          <label class="consent"
+            ><input type="checkbox" name="consent" required /><span
+              >I agree that My Town Guest may contact me about this enquiry. <i>*</i></span
+            ></label
+          >
+          <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+          <button class="button button--yellow enquiry-submit" type="submit">
+            Send Enquiry on WhatsApp <span>↗</span>
+          </button>
+          <p class="form-footnote">Your details will be used to respond to this travel enquiry.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
