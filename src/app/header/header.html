@@ -12,7 +12,7 @@
 
 <header class="site-header">
   <div class="container header__inner">
-    <a class="brand" href="/home" aria-label="My Town Guest home"
+    <a class="brand" routerLink="/home" aria-label="My Town Guest home"
       ><span class="brand__mark">✦</span
       ><span class="brand__words">My Town Guest<small>My Town My Guest Our Pride</small></span></a
     >
@@ -25,22 +25,22 @@
       <span></span><span></span><span></span>
     </button>
     <nav class="nav" id="primary-nav" aria-label="Main navigation">
-      <a class="nav__link active" href="/home">Home</a>
-      <a class="nav__link" href="/destinations">Destinations</a>
-      <a class="nav__link" href="#packages">Packages</a>
-      <a class="nav__link" href="/franchise">Franchise</a>
-      <a class="nav__link" href="#membership">Membership</a>
-      <a class="nav__link" href="/about-us">About Us</a>
-      <a class="nav__link" href="#contact">Contact</a>
+      <a class="nav__link active" routerLink="/home">Home</a>
+      <a class="nav__link" routerLink="/destinations">Destinations</a>
+      <a class="nav__link" routerLink="/home" fragment="packages">Packages</a>
+      <a class="nav__link" routerLink="/franchise">Franchise</a>
+      <a class="nav__link" routerLink="/home" fragment="membership">Membership</a>
+      <a class="nav__link" routerLink="/about-us">About Us</a>
+      <a class="nav__link" routerLink="/home" fragment="contact">Contact Us</a>
 
       @if (!isPlanYourTrip()) {
-        <a class="button button--yellow nav__cta" href="/plan-your-trip"
+        <a class="button button--yellow nav__cta" routerLink="/plan-your-trip"
           >Plan Your Trip <span>↗</span></a
         >
       }
 
       @if (isPlanYourTrip()) {
-        <a class="button button--yellow nav__cta" href="/enquiry">Enquire Now <span>↗</span></a>
+        <a class="button button--yellow nav__cta" routerLink="/enquiry">Enquire Now <span>↗</span></a>
       }
     </nav>
   </div>
