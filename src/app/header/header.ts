@@ -11,6 +11,7 @@ import { RouterLink } from '@angular/router';
   templateUrl: './header.html',
 })
 export class Header implements OnInit, OnDestroy {
+  isMenuOpen = signal(false);
   isPlanYourTrip = signal(false);
   private routerSubscription?: Subscription;
 
@@ -21,7 +22,14 @@ export class Header implements OnInit, OnDestroy {
 
     this.routerSubscription = this.router.events
       .pipe(filter((event): event is NavigationEnd => event instanceof NavigationEnd))
-      .subscribe((event) => this.updatePlanYourTripState(event.urlAfterRedirects));
+      .subscribe((event) => {
+        this.isMenuOpen.set(false);
+        this.updatePlanYourTripState(event.urlAfterRedirects);
+      });
+  }
+
+  toggleMenu() {
+    this.isMenuOpen.update((isOpen) => !isOpen);
   }
 
   ngOnDestroy() {
